@@ -1,0 +1,45 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Environment variables & secrets (including Streamlit secrets)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Machine Learning & AutoGluon / CatBoost artifacts
+AutogluonModels/
+autogluon_models/
+catboost_info/
+*.pkl
+*.joblib
+*.cbm
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data files (uncomment if you don't want to track raw datasets)
+# *.csv
+# *.parquet
+# data/
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
